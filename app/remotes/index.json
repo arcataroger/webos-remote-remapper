@@ -1,0 +1,6 @@
+{
+  "default": "lg-mr25ga",
+  "remotes": [
+    { "id": "lg-mr25ga", "name": "LG Magic Remote MR25GA", "file": "lg-mr25ga.json" }
+  ]
+}

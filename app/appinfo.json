@@ -1,0 +1,14 @@
+{
+  "id": "io.github.arcataroger.remoteremapper",
+  "version": "0.3.0",
+  "vendor": "local",
+  "type": "web",
+  "main": "index.html",
+  "title": "Remote Remapper",
+  "icon": "icon-remote.png",
+  "largeIcon": "largeIcon-remote.png",
+  "iconColor": "#16181d",
+  "bgColor": "#0e0f12",
+  "disableBackHistoryAPI": true,
+  "resolution": "1920x1080"
+}

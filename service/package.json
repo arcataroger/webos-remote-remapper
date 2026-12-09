@@ -1,0 +1,7 @@
+{
+  "name": "io.github.arcataroger.remoteremapper.service",
+  "version": "0.3.0",
+  "description": "Remote Remapper service",
+  "main": "service.js",
+  "license": "MIT"
+}

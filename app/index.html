@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Remote Remapper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="remote-pane">
+      <svg id="remote" aria-label="Remote control"></svg>
+    </section>
+    <section id="panel">
+      <header>
+        <div class="app-name">Remote Remapper</div>
+        <div id="remote-name" class="remote-name"></div>
+      </header>
+      <div id="title" class="title"></div>
+      <div id="subtitle" class="subtitle"></div>
+      <div id="list" class="list" role="listbox"></div>
+      <div id="notice" class="notice" hidden></div>
+      <footer id="footer"></footer>
+    </section>
+  </main>
+  <div id="toast" class="toast" hidden></div>
+  <script src="dev-mock.js" onerror="this.remove()"></script>
+  <script src="app.js"></script>
+</body>
+</html>
